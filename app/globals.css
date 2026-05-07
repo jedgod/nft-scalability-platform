@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(222 47% 6%);
+  --color-foreground: hsl(213 31% 91%);
+
+  --color-card: hsl(222 47% 9%);
+  --color-card-foreground: hsl(213 31% 91%);
+
+  --color-border: hsl(216 34% 17%);
+  --color-input: hsl(216 34% 17%);
+  --color-ring: hsl(216 34% 17%);
+
+  --color-primary: hsl(217 91% 60%);
+  --color-primary-foreground: hsl(222 47% 6%);
+
+  --color-secondary: hsl(222 47% 13%);
+  --color-secondary-foreground: hsl(213 31% 91%);
+
+  --color-muted: hsl(222 47% 13%);
+  --color-muted-foreground: hsl(215 16% 57%);
+
+  --color-accent: hsl(217 91% 60%);
+  --color-accent-foreground: hsl(222 47% 6%);
+
+  --radius-lg: 0.5rem;
+  --radius-md: calc(0.5rem - 2px);
+  --radius-sm: calc(0.5rem - 4px);
+}
+
+/* CSS variable aliases for shadcn component usage */
+:root {
+  --background: 222 47% 6%;
+  --foreground: 213 31% 91%;
+  --card: 222 47% 9%;
+  --card-foreground: 213 31% 91%;
+  --border: 216 34% 17%;
+  --input: 216 34% 17%;
+  --ring: 216 34% 17%;
+  --primary: 217 91% 60%;
+  --primary-foreground: 222 47% 6%;
+  --secondary: 222 47% 13%;
+  --secondary-foreground: 213 31% 91%;
+  --muted: 222 47% 13%;
+  --muted-foreground: 215 16% 57%;
+  --accent: 217 91% 60%;
+  --accent-foreground: 222 47% 6%;
+  --radius: 0.5rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
